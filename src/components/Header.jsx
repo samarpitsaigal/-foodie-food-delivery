@@ -3,13 +3,20 @@ import { assets } from '../assets/assets'
 const Header = () => {
   return (
     <div
-      className="h-[60vh] min-h-[300px] bg-no-repeat bg-cover bg-center relative rounded-2xl"
+      className="relative flex min-h-[360px] items-end overflow-hidden rounded-2xl bg-cover bg-center bg-no-repeat p-5 sm:min-h-[420px] sm:items-center sm:p-10 lg:min-h-[60vh] lg:p-15"
       style={{ backgroundImage: `url(${assets.header_img})` }}
     >
-      <div className='absolute top-20 left-5 sm:top-25 sm:left-15 flex flex-col gap-5 sm:gap-5 items-start fade-in'>
-        <h2 className='text-3xl sm:text-5xl font-bold text-white leading-8 sm:leading-15'>Order your <br /> favourite food here</h2>
-        <p className='text-white text-sm leading-4 max-w-[500px]'>Choose from a diverse menu featuring a delectable array of dishes crafted with the finest ingredients and culinary expertise. Our mission is to satisfy your craving and elevate your dining experience, one delicious meaet aat a time.</p>
-        <button className='text-start bg-white text-black rounded-2xl sm:px-5 sm:py-2 px-3 py-1 font-medium text-gray-600'>View Menu</button>
+      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent sm:bg-gradient-to-r" />
+      <div className="relative flex w-full flex-col items-start gap-3 sm:gap-5 fade-in">
+        <h2 className="text-2xl font-bold leading-tight text-white sm:text-4xl sm:leading-tight lg:text-5xl">
+          Order your <br /> favourite food here
+        </h2>
+        <p className="max-w-[560px] text-[13px] leading-4 text-white/90 sm:text-sm sm:leading-6 lg:text-base">
+          Choose from a diverse menu featuring a delectable array of dishes crafted with the finest ingredients and culinary expertise. Our mission is to satisfy your cravings and elevate your dining experience, one delicious meal at a time.
+        </p>
+        <button className="mt-1 w-fit rounded-2xl bg-white px-4 py-2 font-medium text-gray-700 transition-transform duration-300 hover:scale-105 sm:px-5">
+          View Menu
+        </button>
       </div>
     </div>
   )
