@@ -3,7 +3,7 @@ import React, { useContext } from "react";
 import { storeContext } from "../Context/StoreContext";
 
 const Cart = () => {
-  const { cartitems, food_list, removeFromCart } = useContext(storeContext);
+  const { cartitems, food_list, removeFromCart, currency } = useContext(storeContext);
 
   return (
     <div className="w-full max-w-6xl mx-auto px-4 py-10">
@@ -33,14 +33,14 @@ const Cart = () => {
 
               <p className="font-medium">{item.name}</p>
 
-              <p>₹{item.price}</p>
+              <p>{currency}{item.price}</p>
 
               <p className="border border-gray-300 rounded-md w-fit px-3 py-1">
                 {cartitems[item._id]}
               </p>
 
               <p className="font-semibold">
-                ₹{item.price * cartitems[item._id]}
+                {currency}{item.price * cartitems[item._id]}
               </p>
 
               <p
